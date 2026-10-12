@@ -2,11 +2,8 @@
 
 *
 
-!*.*
 !.gitignore
 !**/.htaccess
-
-*.pdf
 
 !tree/
 !styling/

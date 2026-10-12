@@ -15,14 +15,14 @@ p {
 a:hover { background-color: yellow; }
 h1, hr { display: none; }
 
+/* Original 'tree' styles */
+
 .VERSION {
     font-size: small;
     font-family: serif;
     margin-top: 10px;
     border-top: 1px solid black;
 }
-
-/* Original 'tree' styles */
 
 .NORM  { color: black;   }
 .FIFO  { color: purple;  }
